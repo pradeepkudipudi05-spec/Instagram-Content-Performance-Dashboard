@@ -80,13 +80,6 @@ Instagram Dashboard/
 
 ---
 
-## 📷 Dashboard Preview
-    ![page 1](Images/page 1.png)
-    ![page 2](Images/page 2.png)
-
-
----
-
 ## 📊 KPIs
 
 - Total Reach
